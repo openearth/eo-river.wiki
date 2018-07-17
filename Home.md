@@ -7,6 +7,12 @@ Welcome to the eo-river wiki!
 1. Geometry: MultiPolygon
 2. Properties: none
 
+
+## network.geojson
+
+1. Geometry: Polyline
+2. Properties: branch_id, from_node_id, to_node_id
+
 ```
 {
   "type": "FeatureCollection",
@@ -67,11 +73,6 @@ Welcome to the eo-river wiki!
   ]
 }
 ```
-
-## network.geojson
-
-1. Geometry: Polyline
-2. Properties: branch_id, from_node_id, to_node_id
 
 ## network-properties.geojson
 
