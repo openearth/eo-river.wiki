@@ -7,6 +7,65 @@ Welcome to the eo-river wiki!
 1. Geometry: MultiPolygon
 2. Properties: none
 
+{
+  "type": "FeatureCollection",
+  "columns": {
+    "branch_id": "Long",
+    "system:index": "String"
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "geodesic": true,
+        "type": "LineString",
+        "coordinates": [
+          [
+            -125.0848388671875,
+            39.85915479295669
+          ],
+          [
+            -125.068359375,
+            39.75999140525313
+          ],
+          [
+            -125.18234252929688,
+            39.68605343225984
+          ],
+          [
+            -125.0813859909423,
+            39.56977506496732
+          ],
+          [
+            -124.925537109375,
+            39.66491373749128
+          ],
+          [
+            -124.85687255859375,
+            39.63319206567459
+          ],
+          [
+            -124.81292724609375,
+            39.595106849951904
+          ],
+          [
+            -124.77996826171875,
+            39.53793974517628
+          ],
+          [
+            -124.7772216796875,
+            39.499802162332884
+          ]
+        ]
+      },
+      "id": "0",
+      "properties": {
+        "branch_id": 0
+      }
+    }
+  ]
+}
+
 ## network.geojson
 
 1. Geometry: Polyline
