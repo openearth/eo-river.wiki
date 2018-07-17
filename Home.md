@@ -18,6 +18,8 @@ Welcome to the eo-river wiki!
   "type": "FeatureCollection",
   "columns": {
     "branch_id": "Long",
+    "from_node_id": "Long",
+    "to_node_id": "Long",
     "system:index": "String"
   },
   "features": [
@@ -67,7 +69,9 @@ Welcome to the eo-river wiki!
       },
       "id": "0",
       "properties": {
-        "branch_id": 0
+        "branch_id": 0,
+        "from_node_id": 0,
+        "to_node_id": 0,
       }
     }
   ]
