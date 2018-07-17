@@ -7,6 +7,7 @@ Welcome to the eo-river wiki!
 1. Geometry: MultiPolygon
 2. Properties: none
 
+```
 {
   "type": "FeatureCollection",
   "columns": {
@@ -65,6 +66,7 @@ Welcome to the eo-river wiki!
     }
   ]
 }
+```
 
 ## network.geojson
 
