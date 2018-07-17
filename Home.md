@@ -17,6 +17,7 @@ Welcome to the eo-river wiki!
 1. Geometry: Point
 2. Properties: branch_id, distance, p1, p2, p3, ...
 
+```
 [
   {
     "type": "Feature",
@@ -70,3 +71,4 @@ Welcome to the eo-river wiki!
     }
   }
 ]
+```
