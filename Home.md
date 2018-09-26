@@ -71,7 +71,7 @@ Welcome to the eo-river wiki!
       "properties": {
         "branch_id": 0,
         "from_node_id": 0,
-        "to_node_id": 1,
+        "to_node_id": 1
       }
     }
   ]
